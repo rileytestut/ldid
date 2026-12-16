@@ -1487,7 +1487,7 @@ static void Allocate(const void *idata, size_t isize, std::streambuf &output, co
                 break;
         }
 
-        const char *arch(NULL);
+        const char *arch("unknown");
         switch (mach_header.GetCPUType()) {
             case CPU_TYPE_POWERPC:
                 arch = "ppc";
